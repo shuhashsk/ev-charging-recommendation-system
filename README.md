@@ -75,15 +75,7 @@ The nearest charging stations are ranked based on:
 - Energy Required
 - Charging Station Availability
 
----
 
-### Architecture Diagram
-
-Place your architecture image inside:
-
-```
-hardware_software_assets/
-```
 
 
 
